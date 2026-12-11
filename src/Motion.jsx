@@ -12,7 +12,7 @@ export function Motion(){
   const {motion,lang}=useUI();
   const previousPath=useRef(null);
   useLayoutEffect(()=>{
-    if(previousPath.current!==pathname){window.scrollTo(0,0);previousPath.current=pathname;}
+    if(previousPath.current!==pathname){if(location.hash==="#team")document.getElementById("team")?.scrollIntoView();else window.scrollTo(0,0);previousPath.current=pathname;}
     document.title=pathname==='/'?'EnrollmentCompass — A little clarity. A human connection.':pathname.split('/').filter(Boolean).at(-1)?.replaceAll('-',' ')+' · EnrollmentCompass';
     document.documentElement.dataset.motion=motion?'on':'off';
     if(!motion)return;

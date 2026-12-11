@@ -4,7 +4,7 @@ import {CompassRose,ArrowUp,ArrowUpRight,MapPin} from '@phosphor-icons/react';
 import {useUI} from './ui';
 import {modules} from './data';
 
-const explore=[['/why-change','Why change'],['/solutions','Solutions'],['/demo/workbench','Synthetic demo'],['/pricing','Pilot & pricing'],['/results','Evaluation framework'],['/company','Company'],['/contact','Contact']];
+const explore=[['/why-change','Why change'],['/solutions','Solutions'],['/demo/workbench','Synthetic demo'],['/pricing','Pilot & pricing'],['/results','Evaluation framework'],['/company','Company'],['/team/','Team'],['/contact','Contact']];
 const responsibility=[['/coverage','Demo scope'],['/resources','Resources'],['/trust','Trust & responsibility'],['/trust/consent','Consent'],['/trust/data-lifecycle','Data lifecycle'],['/trust/source-governance','Source governance'],['/integrations','External handoffs'],['/accessibility','Accessibility']];
 
 export function Footer(){const {motion}=useUI();return <footer className="wall-footer" lang="en">
